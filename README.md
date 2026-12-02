@@ -1,4 +1,4 @@
-Railway# Xray Config
+RaiRailwaylway# Xray Config
 
 This repository contains Xray configuration files for VLESS + Reality protocol.
 
